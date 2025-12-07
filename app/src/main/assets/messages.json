@@ -1,0 +1,407 @@
+[
+  {
+    "id": 1,
+    "type": 1,
+    "avatar": "avatar1",
+    "nickname": "张三",
+    "time": "2025-11-22 10:30:00",
+    "content": "你好，在吗？",
+    "unread": true
+  },
+  {
+    "id": 2,
+    "type": 2,
+    "avatar": "system",
+    "nickname": "系统通知",
+    "time": "2025-11-22 09:15:00",
+    "content": "您有一份新的系统通知"
+  },
+  {
+    "id": 3,
+    "type": 1,
+    "avatar": "avatar2",
+    "nickname": "李四",
+    "time": "2025-11-21 18:45:00",
+    "content": "明天一起吃饭吗？",
+    "unread": true
+  },
+  {
+    "id": 4,
+    "type": 1,
+    "avatar": "avatar3",
+    "nickname": "王五",
+    "time": "2025-11-21 15:20:00",
+    "content": "项目进度怎么样了？"
+  },
+  {
+    "id": 5,
+    "type": 2,
+    "avatar": "system",
+    "nickname": "系统通知",
+    "time": "2025-11-20 14:10:00",
+    "content": "您的账号在其他设备登录"
+  },
+  {
+    "id": 6,
+    "type": 1,
+    "avatar": "avatar4",
+    "nickname": "赵六",
+    "time": "2025-11-20 11:30:00",
+    "content": "这个周末有什么安排？",
+    "unread": true
+  },
+  {
+    "id": 7,
+    "type": 1,
+    "avatar": "avatar5",
+    "nickname": "孙七",
+    "time": "2025-11-19 20:05:00",
+    "content": "谢谢你的帮助！"
+  },
+  {
+    "id": 8,
+    "type": 2,
+    "avatar": "system",
+    "nickname": "系统通知",
+    "time": "2025-11-19 16:45:00",
+    "content": "恭喜您获得新人礼包"
+  },
+  {
+    "id": 9,
+    "type": 1,
+    "avatar": "avatar1",
+    "nickname": "张三",
+    "time": "2025-11-18 13:20:00",
+    "content": "记得按时提交报告",
+    "unread": true
+  },
+  {
+    "id": 10,
+    "type": 1,
+    "avatar": "avatar2",
+    "nickname": "李四",
+    "time": "2025-11-18 09:10:00",
+    "content": "会议时间改到下午三点"
+  },
+  {
+    "id": 11,
+    "type": 1,
+    "avatar": "avatar3",
+    "nickname": "王五",
+    "time": "2025-11-17 19:30:00",
+    "content": "这个方案你觉得如何？"
+  },
+  {
+    "id": 12,
+    "type": 2,
+    "avatar": "system",
+    "nickname": "系统通知",
+    "time": "2025-11-17 12:15:00",
+    "content": "您的VIP会员即将到期",
+    "unread": true
+  },
+  {
+    "id": 13,
+    "type": 1,
+    "avatar": "avatar4",
+    "nickname": "赵六",
+    "time": "2025-11-16 17:40:00",
+    "content": "周末一起去爬山吧"
+  },
+  {
+    "id": 14,
+    "type": 1,
+    "avatar": "avatar5",
+    "nickname": "孙七",
+    "time": "2025-11-16 14:25:00",
+    "content": "这个想法很棒！"
+  },
+  {
+    "id": 15,
+    "type": 1,
+    "avatar": "avatar1",
+    "nickname": "张三",
+    "time": "2025-11-15 11:50:00",
+    "content": "需要我帮忙吗？"
+  },
+  {
+    "id": 16,
+    "type": 2,
+    "avatar": "system",
+    "nickname": "系统通知",
+    "time": "2025-11-15 08:30:00",
+    "content": "您有新的好友申请"
+  },
+  {
+    "id": 17,
+    "type": 1,
+    "avatar": "avatar2",
+    "nickname": "李四",
+    "time": "2025-11-14 21:15:00",
+    "content": "明天见！"
+  },
+  {
+    "id": 18,
+    "type": 1,
+    "avatar": "avatar3",
+    "nickname": "王五",
+    "time": "2025-11-14 16:40:00",
+    "content": "资料我已经发给你了"
+  },
+  {
+    "id": 19,
+    "type": 1,
+    "avatar": "avatar4",
+    "nickname": "赵六",
+    "time": "2025-11-13 13:05:00",
+    "content": "这个价格可以接受"
+  },
+  {
+    "id": 20,
+    "type": 2,
+    "avatar": "system",
+    "nickname": "系统通知",
+    "time": "2025-11-13 10:20:00",
+    "content": "活动即将开始"
+  },
+  {
+    "id": 21,
+    "type": 1,
+    "avatar": "avatar5",
+    "nickname": "孙七",
+    "time": "2025-11-12 18:30:00",
+    "content": "谢谢你的邀请"
+  },
+  {
+    "id": 22,
+    "type": 1,
+    "avatar": "avatar1",
+    "nickname": "张三",
+    "time": "2025-11-12 15:15:00",
+    "content": "这个问题我已经解决了"
+  },
+  {
+    "id": 23,
+    "type": 1,
+    "avatar": "avatar2",
+    "nickname": "李四",
+    "time": "2025-11-11 12:40:00",
+    "content": "我们下午两点见面"
+  },
+  {
+    "id": 24,
+    "type": 2,
+    "avatar": "system",
+    "nickname": "系统通知",
+    "time": "2025-11-11 09:05:00",
+    "content": "您的订单已发货"
+  },
+  {
+    "id": 25,
+    "type": 1,
+    "avatar": "avatar3",
+    "nickname": "王五",
+    "time": "2025-11-10 20:50:00",
+    "content": "这个建议很好"
+  },
+  {
+    "id": 26,
+    "type": 1,
+    "avatar": "avatar4",
+    "nickname": "赵六",
+    "time": "2025-11-10 17:25:00",
+    "content": "明天天气不错"
+  },
+  {
+    "id": 27,
+    "type": 1,
+    "avatar": "avatar5",
+    "nickname": "孙七",
+    "time": "2025-11-09 14:10:00",
+    "content": "这个电影值得一看"
+  },
+  {
+    "id": 28,
+    "type": 2,
+    "avatar": "system",
+    "nickname": "系统通知",
+    "time": "2025-11-09 11:30:00",
+    "content": "恭喜您升级为VIP用户"
+  },
+  {
+    "id": 29,
+    "type": 1,
+    "avatar": "avatar1",
+    "nickname": "张三",
+    "time": "2025-11-08 19:45:00",
+    "content": "周末一起聚餐吧"
+  },
+  {
+    "id": 30,
+    "type": 1,
+    "avatar": "avatar2",
+    "nickname": "李四",
+    "time": "2025-11-08 16:20:00",
+    "content": "这个想法很有创意"
+  },
+  {
+    "id": 31,
+    "type": 1,
+    "avatar": "avatar3",
+    "nickname": "王五",
+    "time": "2025-11-07 13:05:00",
+    "content": "资料我已经收到了"
+  },
+  {
+    "id": 32,
+    "type": 2,
+    "avatar": "system",
+    "nickname": "系统通知",
+    "time": "2025-11-07 10:20:00",
+    "content": "您有待处理的任务"
+  },
+  {
+    "id": 33,
+    "type": 1,
+    "avatar": "avatar4",
+    "nickname": "赵六",
+    "time": "2025-11-06 21:30:00",
+    "content": "这个问题需要讨论"
+  },
+  {
+    "id": 34,
+    "type": 1,
+    "avatar": "avatar5",
+    "nickname": "孙七",
+    "time": "2025-11-06 18:15:00",
+    "content": "谢谢你的支持"
+  },
+  {
+    "id": 35,
+    "type": 1,
+    "avatar": "avatar1",
+    "nickname": "张三",
+    "time": "2025-11-05 15:40:00",
+    "content": "这个方案可行"
+  },
+  {
+    "id": 36,
+    "type": 2,
+    "avatar": "system",
+    "nickname": "系统通知",
+    "time": "2025-11-05 12:05:00",
+    "content": "您的积分已到账"
+  },
+  {
+    "id": 37,
+    "type": 1,
+    "avatar": "avatar2",
+    "nickname": "李四",
+    "time": "2025-11-04 09:30:00",
+    "content": "明天见"
+  },
+  {
+    "id": 38,
+    "type": 1,
+    "avatar": "avatar3",
+    "nickname": "王五",
+    "time": "2025-11-03 20:15:00",
+    "content": "这个建议很好"
+  },
+  {
+    "id": 39,
+    "type": 1,
+    "avatar": "avatar4",
+    "nickname": "赵六",
+    "time": "2025-11-03 17:40:00",
+    "content": "周末一起去旅行"
+  },
+  {
+    "id": 40,
+    "type": 2,
+    "avatar": "system",
+    "nickname": "系统通知",
+    "time": "2025-11-02 14:25:00",
+    "content": "您的账户安全提醒"
+  },
+  {
+    "id": 41,
+    "type": 1,
+    "avatar": "avatar5",
+    "nickname": "孙七",
+    "time": "2025-11-02 11:50:00",
+    "content": "谢谢你的帮助"
+  },
+  {
+    "id": 42,
+    "type": 1,
+    "avatar": "avatar1",
+    "nickname": "张三",
+    "time": "2025-11-01 19:30:00",
+    "content": "这个问题我已经解决了"
+  },
+  {
+    "id": 43,
+    "type": 1,
+    "avatar": "avatar2",
+    "nickname": "李四",
+    "time": "2025-11-01 16:15:00",
+    "content": "我们下午两点见面"
+  },
+  {
+    "id": 44,
+    "type": 2,
+    "avatar": "system",
+    "nickname": "系统通知",
+    "time": "2025-10-31 13:05:00",
+    "content": "万圣节快乐"
+  },
+  {
+    "id": 45,
+    "type": 1,
+    "avatar": "avatar3",
+    "nickname": "王五",
+    "time": "2025-10-31 10:20:00",
+    "content": "这个价格可以接受"
+  },
+  {
+    "id": 46,
+    "type": 1,
+    "avatar": "avatar4",
+    "nickname": "赵六",
+    "time": "2025-10-30 21:30:00",
+    "content": "这个电影值得一看"
+  },
+  {
+    "id": 47,
+    "type": 1,
+    "avatar": "avatar5",
+    "nickname": "孙七",
+    "time": "2025-10-30 18:15:00",
+    "content": "这个想法很棒"
+  },
+  {
+    "id": 48,
+    "type": 1,
+    "avatar": "avatar1",
+    "nickname": "张三",
+    "time": "2025-10-29 15:40:00",
+    "content": "需要我帮忙吗？"
+  },
+  {
+    "id": 49,
+    "type": 2,
+    "avatar": "system",
+    "nickname": "系统通知",
+    "time": "2025-10-29 12:05:00",
+    "content": "您有新的消息"
+  },
+  {
+    "id": 50,
+    "type": 1,
+    "avatar": "avatar2",
+    "nickname": "李四",
+    "time": "2025-10-28 09:30:00",
+    "content": "会议推迟到下周"
+  }
+]

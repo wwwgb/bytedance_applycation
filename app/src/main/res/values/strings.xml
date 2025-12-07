@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="dashboard_title">数据分析看板</string>
+    <string name="unread_count_label">今日未读消息</string>
+    <string name="ctr_label">平均点击率</string>
+    <string name="recall_rate_label">消息召回率</string>
+    <string name="detailed_data_label">详细数据</string>
+    <string name="action_dashboard">数据看板</string>
+</resources>
